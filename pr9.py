@@ -49,9 +49,6 @@ def ensure_sample_dataset(file_path="data/sales_data.csv"):
 
         print("Sample dataset created successfully!")
 
-
-# ================= MAIN CLASS =================
-
 class SalesDataAnalyzer:
 
     def __init__(self, file_path=None):
@@ -64,8 +61,6 @@ class SalesDataAnalyzer:
 
     def __del__(self):
         plt.close("all")
-
-    # ================= LOAD DATA =================
 
     def load_data(self, file_path):
 
@@ -85,7 +80,7 @@ class SalesDataAnalyzer:
 
             print("Error loading dataset:", e)
 
-    # ================= CHECK DATA =================
+
 
     def _check_loaded(self):
 
@@ -387,8 +382,6 @@ class SalesDataAnalyzer:
         print("\nCounts:")
         print(numeric.count())
 
-    # ================= STATISTICAL ANALYSIS =================
-
     def statistical_analysis(self):
 
         if not self._check_loaded():
@@ -415,8 +408,6 @@ class SalesDataAnalyzer:
         )
 
         self.aggregate_functions()
-
-    # ================= PIVOT TABLE =================
 
     def create_pivot_table(self):
 
@@ -463,8 +454,6 @@ class SalesDataAnalyzer:
         else:
 
             print("Required columns not found.")
-
-    # ================= VISUALIZATION =================
 
     def visualize_data(self):
 
