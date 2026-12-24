@@ -26,19 +26,6 @@ The project uses Python, pandas, NumPy, Matplotlib, and Seaborn, with an interac
 - **Seaborn:** Statistical plots
 - **Jupyter Notebook:** Interactive development and execution
 
-## Dataset Structure
-
-The notebook includes a sample sales-data generator intended to work with the following fields:
-
-| Column | Description |
-| --- | --- |
-| `SalesID` | Unique identifier for a sales record |
-| `Product` | Product name |
-| `Region` | Sales region |
-| `Sales` | Sales amount |
-| `Profit` | Profit amount |
-| `Year` | Year associated with the record |
-
 
 ## Planned Menu Options
 
