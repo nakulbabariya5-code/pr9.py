@@ -6,8 +6,6 @@ This Python project is a menu-driven sales data analysis and visualization progr
 
 The project uses Python, pandas, NumPy, Matplotlib, and Seaborn, with an interactive command-line menu inside a Jupyter Notebook.
 
-> **Development status:** The current notebook is a work in progress. The sample-data dictionary has missing values for `Sales`, `Profit`, and `Year`, and the notebook currently shows a `SyntaxError`. Complete these sections before expecting the program to run end to end.
-
 ## Project Objectives
 
 - Practice loading CSV data with pandas.
